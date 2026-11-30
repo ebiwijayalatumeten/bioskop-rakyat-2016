@@ -1,14 +1,17 @@
 # Bioskop Rakyat / Bioskop Edukasi — Cianjur, 2016
 
 **Lokasi:** Gedung Kesenian Cianjur, Cianjur
+
 **Tanggal:** 05 Februari 2016 (05/02/2016)
-**Peran:** Event Director — 【entity-Ebi Wijaya Latumeten¦canonical_name=Ebi】
+
+**Peran:** Event Director — Ebi Wijaya Latumeten
+
 **Penyelenggara:** Bumi Manusia Foundation
 
 ## Cerita Lengkap — Versi Final
 
 Bioskop Rakyat / Bioskop Edukasi — Cianjur, 2016
-Event Director: 【entity-Ebi Wijaya Latumeten¦canonical_name=Ebi】
+Event Director: Ebi Wijaya Latumeten
 
 Saat itu Cianjur tidak ada bioskop. Kami membuat bioskop sendiri selama satu hari, dibagi 4 sesi, tiap sesi 400-500 orang.
 
